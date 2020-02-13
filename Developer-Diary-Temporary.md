@@ -1,0 +1,123 @@
+# Temporary for documentation purposes
+
+3rd October
+-First meeting with supervisor Dominic
+-Went over game design
+
+***
+
+11th October 
+-Created Github repository
+
+***
+
+22nd October
+-Full game idea scoped, will add to ReadMe soon.
+
+***
+
+1st November
+-New file added for future ideas and the development plan.
+-Planning meeting with Dominic to discuss development methods/what to develop first.
+
+***
+
+4th November
+-Researching FPS tutorials for Unity on YouTube as guidance.
+
+***
+
+13th November
+Supervisor meeting #2.
+
+***
+
+14th November
+-Project skeleton created.
+
+***
+
+20th November
+-Full project scope planned out, development commencing 25th November after thorough research.
+
+***
+
+10th December
+-Had meeting with Dominic, discussed ideas.
+-Idea changed from FPS to Open World (Fantasy). More in tune with my preferences.
+-Researching ways on creating a free server for Unity multiplayer. Try run on same computer at first and then two computers.
+
+***
+
+2nd Jan
+-Development restarting, a lot of research and ideas done at this point (all game ideas taught out, will create a game design document to display all ideas soon.
+-Photon 2 videos underway, first part of development is multiplayer with 2 laptops.
+
+***
+
+14th Jan
+-Added Photon to project, working and connects to EU servers.
+
+***
+
+15th Jan
+-Developing Photon Multiplayer Scene
+
+***
+
+20th Jan
+-Completed Photon setup.
+-To do : Add player movement to PhotonPlayer objects and test with standalone/quickstart builds.
+
+***
+
+24th Jan
+-Unity-chan player model added with associated scripts. Downloaded model from asset store, currently adjusting code to fit project. 
+-Very basic scene was downloaded with Unity-chan model, will build on top of that. 
+-Photon set up still needs adjusting. Player is duplicating but not in seperate builds. Currently testing seperate movements with 2 player objects (cloned and normal).
+
+***
+
+29th Jan
+-Adjusting the Scope of the project.
+-Scheduled meeting with supervisor for next week (meeting #4)
+-Added and took away functions. Still adjusting Photon and may need to switch to other Multiplayer method. 
+
+***
+
+4th February
+-Most planning of game done with Agile methodology, coding to be done by end of February and fix issues by end of March.
+-Got template for LaTeX document and will make Introduction and other items required in coming week.
+-Meeting tomorrow with Dominic.
+-Added several game assets from the Unity store.
+-Started a simple scene with a ground plane and a player. Adding movement script for player soon.
+
+***
+
+5th February
+-Meeting #4 with Dominic, discussed ideas for Multiplayer setup.
+
+***
+
+6th February
+-Updated README with proper design layout and functions in game. 
+-AI system should be developed next as it may cause problems if not developed soon.
+-To do : Movement for player(s).
+
+***
+
+7th February
+-Added full movement script with mouse look and jumping functions.
+-To do : Add with multiplayer function and check to see if both players can be controlled + other functionality.
+
+***
+
+11th February
+-Made a mini map that follows player perfectly. 
+
+***
+
+13th February
+-Added a small town with front gate and trees/proper textures to items in area.
+-To do : Fully develop a suitable scene to navigate in and change ground texture. 
+-Add fences, more walls, an interactable door, npc(with quest) and pause menu by 16th (Sunday night). Possibly a player sprite with animations or character stats if not possible. Get a rock sprite off Unity store.
