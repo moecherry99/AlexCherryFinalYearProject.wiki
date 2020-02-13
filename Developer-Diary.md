@@ -1,0 +1,14 @@
+3D startup video for FPS shooter in Unity
+https://www.youtube.com/watch?v=UK57qdq_lak - Brackeys Tutorial
+
+Photon 2 Setup for Client-Server (series of videos by Info Gamer)
+https://www.youtube.com/playlist?list=PLWeGoBm1YHVhH43SRzCo6Qr3Lm1W4Rw8z
+
+Basic 3D Unity video by Brackeys
+https://www.youtube.com/watch?v=IlKaB1etrik&t=2s
+
+3D Movement in Unity for FPS by Brackeys
+https://www.youtube.com/watch?v=_QajrabyTJc
+
+Mini Map for Unity by Brackeys
+https://www.youtube.com/watch?v=28JTTXqMvOU
