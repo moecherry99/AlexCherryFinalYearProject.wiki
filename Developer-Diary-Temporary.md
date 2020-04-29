@@ -144,9 +144,6 @@ accurate and not static.
 -Obstacle around NPC has been added, need to add interaction with NPC so that it completes level/awards player with stat boosts for next level. 
 -Game logic applied/bug fixes.
 
---------------------------------------------
-FINISHING TOUCHES BY 10TH March
---------------------------------------------
 -To do : 
 -1. Add main screen to go to game (continue/new etc).
 -2. Add sound effects/music.
