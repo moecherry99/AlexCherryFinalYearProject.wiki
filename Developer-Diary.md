@@ -318,7 +318,12 @@ To do :
 -All documentation needed : LaTeX document (35-45 pages), ReadMe (10 pages).
 -Wiki (insert diary and other stuff), finish word document/planning doc update.
 -Screencast + video for dominic on menus
-
+***
+29th April
+-Game executable working
+-Updating readme properly now, need to finish off wiki too
+-LaTeX doc underway, need to do tech rev/analysis etc on it
+-Screencast to do (5-10 mins)
 
 
 
